@@ -2,7 +2,7 @@
 
 A Chrome side panel that notices what you're doing and offers the right **agent** for it: for research papers, pictures, slides, YouTube lectures and trips, plus a general one. Each agent works in a loop, uses real tools, and shows every step.
 
-**Demo video:** ADD-YOUR-YOUTUBE-LINK · **Logs of real runs:** [logs/](logs/)
+**Demo video:** https://youtu.be/FpYfRD6252Y · **Logs of real runs:** [logs/](logs/)
 
 - Assignment 1: rules that suggest an AI app for the page you're on.
 - Assignment 2: an LLM (Gemini or Claude) that picks the task and writes the prompt. See [docs/README-week2.md](docs/README-week2.md).
